@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Galeri Fotografi – Portofolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="title">Galeri Fotografi</h1>
+      <p class="subtitle">Klik foto untuk melihat versi besar dan deskripsi lengkap</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="gallery" aria-label="Galeri foto">
+      <figure class="card">
+        <img src="https://picsum.photos/id/1015/600/400" 
+             alt="Gunung & kabut pagi" 
+             data-description="Pemandangan gunung yang diselimuti kabut pagi menghadirkan suasana tenang dan damai. Udara yang sejuk dan segar menyelimuti kawasan pegunungan, sementara kabut tipis yang menggantung di antara pepohonan memberikan nuansa misterius dan menenangkan. Cahaya matahari yang perlahan menembus kabut menambah keindahan alami, menciptakan panorama yang menenangkan hati dan menyegarkan pikiran.." />
+        <figcaption>Gunung & kabut pagi</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1025/600/400" 
+             alt="Potret husky" 
+             data-description="Anjing Siberian Husky dengan mata tajam dan bulu tebal yang khas tampil elegan dalam potret ini. Ekspresinya yang tenang namun penuh energi mencerminkan karakter Husky yang cerdas, setia, dan aktif. Paduan warna bulu hitam-putih serta tatapan matanya yang memikat menjadikan potret ini penuh pesona dan keanggunan alami." />
+        <figcaption>Potret husky</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1039/600/400" 
+             alt="Pesona Air Terjun" 
+             data-description="Air terjun yang mengalir deras di tengah alam hijau menciptakan suasana menenangkan sekaligus memukau. Percikan air yang membentuk kabut halus menambah kesegaran udara di sekitarnya, sementara suara gemericik air memberikan rasa damai. Pemandangan ini memancarkan keindahan alami yang menenangkan jiwa dan menyegarkan pikiran." />
+        <figcaption>Pesona Air Terjun</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1040/600/400" 
+             alt="Hutan pinus" 
+             data-description="Deretan pohon pinus yang menjulang tinggi menciptakan suasana sejuk dan damai. Cahaya matahari yang menembus celah-celah dedaunan menambah kesan hangat sekaligus menenangkan. Aroma khas pinus dan udara segar pegunungan menghadirkan pengalaman alam yang menyejukkan hati dan pikiran." />
+        <figcaption>Hutan pinus</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1050/600/400" 
+             alt="Keindahan Laut" 
+             data-description="Hamparan laut biru yang luas dihiasi oleh pulau kecil di tengahnya, menciptakan panorama alami yang menakjubkan. Ombak yang tenang memantulkan cahaya matahari, sementara hijau pepohonan di pulau menambah kesan segar dan damai. Pemandangan ini menghadirkan ketenangan sekaligus keindahan alam tropis yang mempesona." />
+        <figcaption>Keindahan Laut</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1069/600/400" 
+             alt="Pesona Kehidupan Bawah Laut" 
+             data-description="Keindahan bawah laut menampilkan panorama penuh warna dengan terumbu karang yang memikat, ikan-ikan tropis yang berenang lincah, dan makhluk laut unik yang hidup berdampingan. Cahaya matahari yang menembus air menambah pesona alami, menciptakan suasana damai dan menakjubkan. Pemandangan ini mengingatkan kita akan betapa kayanya ekosistem laut yang patut dijaga." />
+        <figcaption>Pesona Kehidupan Bawah Laut</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1074/600/400" 
+             alt="Pesona Sang Raja Hutan" 
+             data-description="Potret close-up hewan besar ini menampilkan tatapan tajam dan penuh wibawa. Detail tekstur wajahnya dan sorot matanya memancarkan kekuatan sekaligus keanggunan, menghadirkan nuansa alam liar yang memikat." />
+        <figcaption>Pesona Sang Raja Hutan</figcaption>
+      </figure>
+      <figure class="card">
+        <img src="https://picsum.photos/id/1084/600/400" 
+             alt="Kehidupan Walrus di Pantai Arktik" 
+             data-description="Walrus yang beristirahat di tepi pantai ini memperlihatkan ciri khas gading panjang dan tubuh besar mereka. Hewan laut ini dikenal sebagai penyelam ulung dan bagian penting dari ekosistem Arktik, memberikan gambaran nyata tentang kehidupan satwa liar di wilayah dingin bumi" />
+        <figcaption>Kehidupan Walrus di Pantai Arktik</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <!-- Modal untuk lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img" src="" alt="" />
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2025 Portofolio Fotografi</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
